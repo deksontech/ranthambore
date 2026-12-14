@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /thank-you/
+Disallow: /book.php
+
+Sitemap: https://ranthamborenaturecamp.com/sitemap.xml
